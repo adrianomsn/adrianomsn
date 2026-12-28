@@ -5,10 +5,10 @@ I work with data and love talking about all kinds of things that interest me, su
 
 - Bachelor's degree in Economics from the Federal University of Ceará (UFC).
     - Magna Cum Laude distinction for excellent performance.
-- Since 2021, I have worked in the data field as a data analyst and data engineer.
+- I have almost 5 years' experience working in data analysis and engineering.
 - My main job responsibilities:
     - Maintenance and development of pipelines using Python, SQL, dbt, Prefect and GCP;
-    - Statistical data analysis to inform stakeholder decision-making and the development of KPIs, etc.
+    - Statistical and spatial data analysis to inform stakeholder decision-making and the development of KPIs, etc.
 
 </div>
 <img src = "banner.gif" width = "325px" align = "right">
